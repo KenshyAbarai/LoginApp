@@ -12,9 +12,9 @@ Ingreso de contraseña del usuario
 El usuario ingresa y verifica su contraseña para acceder al sistema
 Tambien permite recuperar la contraseña por correo electronico o WhatsApp y muestra los terminos y condiciones de uso
 */
-public class Password extends javax.swing.JFrame {
+public class Contraseña extends javax.swing.JFrame {
     
-    private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(Password.class.getName());
+    private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(Contraseña.class.getName());
     //Correo o telefono del usuario desde la ventana login
     private String correoUsuario;
     
@@ -25,18 +25,18 @@ public class Password extends javax.swing.JFrame {
     Constructor vacio
     Se usa cuando se abre la ventana sin un usuario previo (pruebas)
      */
-    public Password() {
+    public Contraseña() {
         initComponents();
         setLocationRelativeTo(null); 
         CerrarVentana.configurar(this);
     }
     
     /*
-    Constructor de la ventana Password con usuario identificado
+    Constructor de la ventana Contraseña con usuario identificado
     Recibe el correo o telefono del usuario desde la ventana login, verifica su existencia en la base de datos y marca el checkbox
     de terminos automaticamente si ya estaba registrado
      */
-    public Password(String correo) {
+    public Contraseña(String correo) {
         initComponents();
         setLocationRelativeTo(null);
         this.correoUsuario = correo;
@@ -256,7 +256,7 @@ public class Password extends javax.swing.JFrame {
                 lblError.setForeground(new java.awt.Color(0, 153, 0));
                 lblError.setText("Bienvenido");
                 this.dispose();
-                new Splash().setVisible(true);
+                new PantallaCarga().setVisible(true);
             } else {
                 
                 //Contraseña incorrecta 
@@ -290,7 +290,7 @@ public class Password extends javax.swing.JFrame {
                            
         Al continuar aceptas estos terminos.""";
 
-        TermsFrame t = new TermsFrame(null, titulo, contenido, false);
+        TérminosYcondiciones t = new TérminosYcondiciones(null, titulo, contenido, false);
         t.setVisible(true);
     }//GEN-LAST:event_jLabel5MouseClicked
     /*
@@ -391,7 +391,7 @@ public class Password extends javax.swing.JFrame {
         //</editor-fold>
 
         /* Create and display the form */
-        java.awt.EventQueue.invokeLater(() -> new Password().setVisible(true));
+        java.awt.EventQueue.invokeLater(() -> new Contraseña().setVisible(true));
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables

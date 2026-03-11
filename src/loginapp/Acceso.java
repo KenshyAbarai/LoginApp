@@ -10,12 +10,12 @@ import java.sql.ResultSet;
 /*
 Inicio de sesion.
 El usuario ingresa su correo, numero de telefono o nombre de usuario para identificarse antes de ingresar su contraseña
-Si el usuario es encontrado en la base de datos, se abre la ventana Password
+Si el usuario es encontrado en la base de datos, se abre la ventana Contraseña
 */
-public class Login extends javax.swing.JFrame {
+public class Acceso extends javax.swing.JFrame {
     
-    private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(Login.class.getName());
-    public Login() {
+    private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(Acceso.class.getName());
+    public Acceso() {
         initComponents();
         setLocationRelativeTo(null);
         jLabel5.setText(""); //Limpia el mensaje de error al iniciar
@@ -134,7 +134,7 @@ public class Login extends javax.swing.JFrame {
                 
                 //Si encuentra al usuario abre la ventana de contraseña
                 String correo = rs.getString("correo");
-                Password pass = new Password(correo);
+                Contraseña pass = new Contraseña(correo);
                 pass.setVisible(true);
                 this.dispose();
             } else {
@@ -166,7 +166,7 @@ public class Login extends javax.swing.JFrame {
         //</editor-fold>
 
         /* Create and display the form */
-        java.awt.EventQueue.invokeLater(() -> new Login().setVisible(true));
+        java.awt.EventQueue.invokeLater(() -> new Acceso().setVisible(true));
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables

@@ -10,8 +10,8 @@ Puede funcionar en dos modos segun el parametro
 - Modo aceptacion (true): muestra boton "Aceptar" y al cerrarse marca el checkbox de terminos en la ventana SignUp
 - Modo informativo (false): muestra boton "Cerrar" y simplemente cierra la ventana sin ninguna accion adicional
  */
-public class TermsFrame extends javax.swing.JFrame {
-    private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(TermsFrame.class.getName());
+public class TérminosYcondiciones extends javax.swing.JFrame {
+    private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(TérminosYcondiciones.class.getName());
     private SignUp signup;
     
     /*
@@ -20,7 +20,7 @@ public class TermsFrame extends javax.swing.JFrame {
     false → botón "Cerrar" (solo informativo, sin acción adicional)
     */
     private boolean requiereAceptacion;
-    public TermsFrame(SignUp signup, String titulo, String contenido, boolean requiereAceptacion) {
+    public TérminosYcondiciones(SignUp signup, String titulo, String contenido, boolean requiereAceptacion) {
         initComponents();
         setLocationRelativeTo(null);
         this.signup = signup;

@@ -4,7 +4,7 @@
  */
 package loginapp;
 /*
-Ventana de pantalla de carga (Splash) de la aplicacion
+Ventana de pantalla de carga (PantallaCarga) de la aplicacion
 Se muestra durante 3 segundos con una barra de progreso animada
 mientras se prepara la transición hacia la ventana Principal
 Cuenta con dos constructores:
@@ -12,10 +12,10 @@ Cuenta con dos constructores:
 - Con correo: usado al registrarse desde SignUp
 En ambos casos el comportamiento es idéntico: esperar 3 segundos y abrir Principal
  */
-public class Splash extends javax.swing.JFrame {
+public class PantallaCarga extends javax.swing.JFrame {
     
-    private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(Splash.class.getName());
-    public Splash() {
+    private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(PantallaCarga.class.getName());
+    public PantallaCarga() {
         initComponents();
         setLocationRelativeTo(null);
         
@@ -33,9 +33,9 @@ public class Splash extends javax.swing.JFrame {
     /*
     Constructor usado al registrarse desde la ventana SignUp
     Recibe el correo del nuevo usuario registrado
-    Muestra la pantalla de carga y después de 3 segundos abre la ventana Principal y cierra el Splash
+    Muestra la pantalla de carga y después de 3 segundos abre la ventana Principal y cierra el PantallaCarga
     */
-    public Splash(String correo) {
+    public PantallaCarga(String correo) {
         initComponents();
         setLocationRelativeTo(null);
 
@@ -43,7 +43,7 @@ public class Splash extends javax.swing.JFrame {
         javax.swing.Timer timer = new javax.swing.Timer(3000, e -> {
             Principal p = new Principal();
             p.setVisible(true);
-            this.dispose(); //Cierra el Splash
+            this.dispose(); //Cierra el PantallaCarga
         });
         timer.setRepeats(false); //Ejecutar solo una vez
         timer.start();
@@ -128,7 +128,7 @@ public class Splash extends javax.swing.JFrame {
         //</editor-fold>
 
         /* Create and display the form */
-        java.awt.EventQueue.invokeLater(() -> new Splash().setVisible(true));
+        java.awt.EventQueue.invokeLater(() -> new PantallaCarga().setVisible(true));
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
